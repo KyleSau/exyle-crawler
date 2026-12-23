@@ -1,0 +1,206 @@
+id,url,firecrawl_f1,firecrawl_f1_with_code,firecrawl_result,firecrawl_read,firecrawl_seconds,backup_f1,backup_f1_with_code,backup_result,backup_read,backup_seconds,alone_f1,alone_f1_with_code,alone_result,alone_read,alone_seconds,firecrawl_credits,backup_credits
+60,http://energylab.org.au,0.827586,0.827586,read,1,5.01,0.995215,0.995215,read,1,1.48,0.995215,0.995215,read,1,1.48,1,0
+282,https://www.tradingview.com/symbols/UMAUSDT/ideas/?sort=recent,0.6097,0.6097,read,1,2.61,0.593714,0.593714,read,1,0.29,0.593714,0.593714,read,1,0.29,1,0
+875,https://www.jupresear.ch/t/jup-k-a-r-e-lets-test-our-jup-knowledge-and-earn-some-rewards/25404/31,0.961644,0.961644,read,1,7.37,0.355987,0.355987,read,1,5.81,0.355987,0.355987,read,1,5.81,1,0
+92,https://www.blackberry.com/us/en/company/newsroom/press-releases/2022/blackberry-radar-and-isaacc-team-up-to-help-trucking-companies-improve-asset-utilization-and-fleet-visibility,0.058824,0.058824,gone,0,2.42,0.134146,0.134146,gone,0,2.07,0.134146,0.134146,gone,0,2.07,1,0
+774,https://www.floridabar.org/directories/find-mbr/profile/?num=1019164,0.296296,0.296296,read,1,2.67,0.839506,0.839506,read,1,7.04,0.839506,0.839506,read,1,7.04,1,0
+787,https://docs.merge.dev/integrations/ticketing/gorgias/sync-frequencies/,0.768,0.768,read,1,2.97,0.768,0.768,read,1,5.42,0.768,0.768,read,1,5.42,1,0
+612,https://docs.oracle.com/javase/specs/jls/se21/html/jls-5.html,0.845902,0.95114,read,1,3.07,0.884422,0.996667,read,1,0.33,0.884422,0.996667,read,1,0.33,1,0
+839,https://www.ign.com/wikis/bittrip-presents-runner-2,0.0,0.0,not supported,0,0.09,0.96,0.96,read,1,5.31,0.96,0.96,read,1,5.31,0,0
+949,https://forum.cursor.com/t/is-2000-fast-requests-the-maximum/51085,0.604255,0.604255,read,1,6.83,0.803213,0.803213,read,1,0.36,0.803213,0.803213,read,1,0.36,1,0
+769,https://www.telekom.de/shop/geraet/apple/apple-iphone-15/schwarz-128-gb?categoryId=smartphones&tariffId=MF_17486&tariffCategoryId=smartphone-tarife,0.244224,0.244224,read,1,7.14,0.237942,0.237942,read,1,12.33,0.237942,0.237942,read,1,12.33,1,0
+476,https://scalesmartofficial.com/direct-confirmation-usa/,0.164103,0.164103,read,1,6.06,0.164103,0.164103,read,1,7.54,0.164103,0.164103,read,1,7.54,1,0
+974,https://www.ebgames.com.au/search/query?category=toys-hobbies&subcategory=toys-hobbies-trading-cards&sort=releasedate&order=desc&attributes=franchise%3Apokemon&attributes=trading-card-type%3Abooster-boxes&attributes=trading-card-type%3Aboosters&attributes=trading-card-type%3Acollections,0.0,0.8,read,1,17.77,0.8,0.8,read by Firecrawl,1,25.07,0.0,0.0,refused,0,7.31,1,1
+793,https://a-rent.com/public/uploads/images/MR193-ManualWM.pdf,0.923077,0.923077,read,1,0.98,0.961538,0.961538,read,1,1.02,0.961538,0.961538,read,1,1.02,3,0
+791,https://docs.sprinthub.com/topicos/converter/chatbot/chatbot-duvidas-comuns/chatbot-logica-de-saida-do-bloco-de-condicao-quando-o-nao-e-a-saida-positiva,0.962617,0.962617,read,1,3.61,0.962617,0.962617,read,1,0.47,0.962617,0.962617,read,1,0.47,1,0
+789,https://press.nordstrom.com/news-releases/news-release-details/nordstrom-reports-holiday-sales-updates-outlook-0/,0.998532,0.998532,read,1,1.73,0.995608,0.995608,read,1,0.42,0.995608,0.995608,read,1,0.42,1,0
+938,http://multiplecapital.com,0.380952,0.380952,read,1,6.4,0.380952,0.380952,read,1,7.55,0.380952,0.380952,read,1,7.55,1,0
+46,https://www.goalfore.cn/a/5595.html,1.0,1.0,read,1,6.31,1.0,1.0,read,1,1.13,1.0,1.0,read,1,1.13,1,0
+473,http://www.360doc.com/content/23/0521/10/5820348_1081533855.shtml,0.0,0.0,error,0,2.07,0.0,0.0,unreachable,0,0.82,0.0,0.0,unreachable,0,0.82,0,0
+604,https://www.testwall.com/keysight-technologies-dsav334a,0.669951,0.669951,read,1,10.19,0.634361,0.634361,read by Firecrawl,1,11.93,0.147727,0.147727,refused,0,1.74,1,1
+82,https://www.service-public.fr/particuliers/actualites/A17207,0.927835,0.927835,read,1,2.79,0.893401,0.893401,read,1,2.38,0.893401,0.893401,read,1,2.38,1,0
+399,https://help-teller.more.com/en/collections/3392038-edit-existing-events,0.866667,0.866667,read,1,2.34,0.866667,0.866667,read,1,2.31,0.866667,0.866667,read,1,2.31,1,0
+285,http://wunderkind.co,0.359223,0.359223,read,1,3.27,0.364532,0.364532,read,1,0.38,0.364532,0.364532,read,1,0.38,1,0
+255,https://help.checkr.com/hc/en-us/articles/360037773534-Flock-Checkr-Integration-User-Guide,0.972603,0.972603,read,1,5.55,0.972603,0.972603,read by Firecrawl,1,11.34,0.025,0.025,read,1,5.79,1,1
+968,https://help.trainerize.com/hc/en-us/articles/16950447732372-Calculating-TDEE-BMR-for-Transgender-or-Non-Binary-Individuals,0.995074,0.995074,read,1,1.99,0.992629,0.992629,read,1,0.3,0.992629,0.992629,read,1,0.3,1,0
+772,https://www.pywhy.org/dowhy/v0.11.1/_modules/dowhy/gcm/falsify.html,0.051948,0.824053,read,1,2.36,0.051948,0.824053,read,1,0.28,0.051948,0.824053,read,1,0.28,1,0
+584,http://digitroniklabs.com,0.0,0.0,error,0,20.74,0.0,0.0,unreachable,0,26.28,0.0,0.0,unreachable,0,26.28,0,0
+45,https://solutions.moen.com/Article_Library/Kitchen_Handle%3A_Integra_Model_87315_and_67315,0.956897,0.956897,read,1,3.01,0.951965,0.951965,read,1,1.11,0.951965,0.951965,read,1,1.11,1,0
+324,https://thinkfcm.com/our-team/jonathan-edwards/,0.016529,0.016529,refused,0,4.45,0.790909,0.790909,read,1,1.9,0.790909,0.790909,read,1,1.9,0,0
+805,https://help2.minted.com/s/article/credit-card-security,0.960486,0.960486,read,1,3.88,0.945122,0.945122,read by Firecrawl,1,7.92,0.011696,0.011696,read,1,4.04,1,1
+801,https://www.daifuku.com/company/summary/,0.857143,0.857143,read,1,5.06,0.824427,0.824427,read,1,0.77,0.824427,0.824427,read,1,0.77,1,0
+869,https://springfieldbottomline.com/2025/04/springfield-utility-board-recognized-nationally-for-safety-and-electric-reliability,0.964371,0.964371,read,1,2.94,0.975845,0.975845,read,1,0.35,0.975845,0.975845,read,1,0.35,1,0
+493,https://interpret.csis.org/translations/the-butterfly-effect-of-the-russia-ukraine-conflict-and-geopolitical-risks-to-chinas-food-security/,0.363636,0.363636,read,1,5.34,0.363636,0.363636,read,1,1.22,0.363636,0.363636,read,1,1.22,1,0
+999,http://investor-relations.snpgroup.com/siteassets/4-governance/en/2024/snp-se_modern_slavery_act_statement_2024_signed.pdf,0.9375,0.9375,read,1,0.95,0.0,0.0,unreadable,0,0.78,0.0,0.0,unreadable,0,0.78,4,0
+400,https://docs.nvidia.com/nim/multimodal-safety/latest/models.html,0.961326,0.989011,read,1,1.78,0.961326,0.989011,read,1,0.24,0.961326,0.989011,read,1,0.24,1,0
+459,http://acquisinsurance.com,1.0,1.0,read,1,5.93,0.991071,0.991071,read,1,2.68,0.991071,0.991071,read,1,2.68,1,0
+903,https://www.dontpayfull.com/at/snugnitureonline.com,0.568182,0.568182,read,1,1.75,0.568182,0.568182,read by Firecrawl,1,9.04,0.028169,0.028169,refused,0,7.29,1,1
+531,https://blog.google/products/google-cloud/ai-trends-business-2025/,0.971332,0.971332,read,1,2.27,0.99661,0.99661,read,1,0.57,0.99661,0.99661,read,1,0.57,1,0
+847,https://www.juliamclearon.com/product-category/sale/,0.0,0.0,error,0,0.2,0.0,0.0,unreachable,0,0.04,0.0,0.0,unreachable,0,0.04,0,0
+663,https://www.arabianbusiness.com/industries/industries-culture-society/401874-sondos-al-qattan-has-free-right-to-her-opinion-says-kanoo-group-chairman,0.863717,0.863717,read,1,11.69,0.864198,0.864198,read by Firecrawl,1,13.38,0.095808,0.094955,refused,0,1.69,1,1
+681,http://view.com/blog,0.852368,0.852368,read,1,2.57,0.905444,0.905444,read,1,0.64,0.905444,0.905444,read,1,0.64,1,0
+803,https://www.govinfo.gov/content/pkg/BILLS-110hr3793ih/pdf/BILLS-110hr3793ih.pdf,1.0,1.0,read,1,0.67,1.0,1.0,read,1,0.36,1.0,1.0,read,1,0.36,6,0
+576,https://www.bardagi.com/en/team/caroline-levesque-2,0.906667,0.906667,read,1,6.1,0.86747,0.86747,read,1,1.58,0.86747,0.86747,read,1,1.58,1,0
+155,https://www.deribit.com/kb/8-july-2021,0.75,0.75,read,1,4.63,0.75,0.75,read by Firecrawl,1,13.89,0.0,0.0,refused,0,9.26,1,1
+323,https://www.cbr.com/why-harry-potter-did-not-die-deathly-hallows/,0.782946,0.782946,read,1,2.21,0.782946,0.782946,read,1,0.59,0.782946,0.782946,read,1,0.59,1,0
+929,https://www.portaking.com/mezzanines/,0.916667,0.916667,read,1,3.02,0.918083,0.918083,read,1,0.19,0.918083,0.918083,read,1,0.19,1,0
+784,https://www.aeaweb.org/articles?id=10.1257%2Faer.20220973,0.954907,0.954907,read,1,1.77,0.98103,0.98103,read,1,0.72,0.98103,0.98103,read,1,0.72,1,0
+632,https://www.theshantyrestaurant.com/,0.863248,0.863248,read,1,3.02,0.975207,0.975207,read,1,3.7,0.975207,0.975207,read,1,3.7,1,0
+962,https://viewdns.info/reverseip/?host=telegtrle.one&t=1,0.870588,0.870588,read,1,5.5,0.95,0.95,read by Firecrawl,1,12.9,0.179104,0.179104,refused,0,7.4,1,1
+226,https://www.kudani.com,0.927536,0.927536,read,1,4.36,0.897059,0.897059,read,1,1.32,0.897059,0.897059,read,1,1.32,1,0
+192,http://www.allvoices.co/ebooks/quick-guide-to-eu-whistleblower-compliance,0.950495,0.950495,read,1,2.46,0.950495,0.950495,read,1,0.3,0.950495,0.950495,read,1,0.3,1,0
+243,https://bluebungalow.com.au/products/simplified-cobalt-crewneck-jumper,0.147465,0.147465,gone,0,4.07,0.09009,0.09009,gone,0,0.67,0.09009,0.09009,gone,0,0.67,1,0
+269,https://mopsov.twse.com.tw/mops/web/t05st02?step=1&off=1&firstin=1&TYPEK=otc&i=2&h20=\ufffdx\ufffdd\ufffd\u0367\ufffd&h21=6589&h22=20250516&h23=3008&h24=\ufffd\ufffd\ufffd\ufffd\ufffdq\ufffdV\ufffd\ufffd\ufffd\u0127J\ufffd\ufffd\ufffd\ufffd\ufffd\u00e5\u0365D\ufffd\u07be\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd\ufffd\ufffd\ufffd\ufffd~\r\nEG1206A(pertuzumab\ufffd\u036a\ufffd\ufffd\u06e6\ufffd\ufffd\ufffd)\ufffd\u0124T\ufffd\ufffd\ufffd{\ufffd\u0278\ufffd\ufffd\ufffdp\ufffde\ufffd\ufffd&h25=1&pgname=t05st02,0.571429,0.571429,read,1,3.49,1.0,1.0,read,1,5.91,1.0,1.0,read,1,5.91,1,0
+737,"https://news.cision.com/kemira-oyj/r/change-in-kemira-oyj-s-group-leadership-team--ulrika-dunker-appointed-as-the-new-evp-people---cultur,c4164578",0.993377,0.993377,read,1,1.93,0.986726,0.986726,read,1,0.7,0.986726,0.986726,read,1,0.7,1,0
+114,https://www.smartphoto.nl/wanddecoratie/hout,0.146341,0.146341,read,1,3.75,0.145833,0.145833,read,1,4.1,0.145833,0.145833,read,1,4.1,1,0
+67,https://www.herserenity.com/blog/the-connection-between-trauma-and-chronic-health-conditions-in-women,0.95,0.95,read,1,3.17,0.929412,0.929412,read,1,0.7,0.929412,0.929412,read,1,0.7,1,0
+841,https://www.cabinetnow.com/base-cabinets/?page=2&srsltid=AfmBOop6x-YmInHQRb5KPQ98jCu0t2n8iGBfxvuqji_RKV6Nm2idJZrB,0.333333,0.333333,read,1,2.52,0.669811,0.669811,read,1,1.03,0.669811,0.669811,read,1,1.03,1,0
+394,https://www.valleycentral.com/reviews/br/beauty-personal-care-br/sun-tanning-br/the-best-sunscreen-for-your-face/,0.988506,0.988506,read,1,3.72,0.988506,0.988506,read by Firecrawl,1,12.32,0.068493,0.068493,refused,0,8.6,1,1
+642,https://www.realtor.com/realestateandhomes-search/Houston_TX/schools/Gross-Elementary-School-0768700121,0.380952,0.380952,read,1,5.97,0.30303,0.30303,read by Firecrawl,1,13.12,0.020513,0.020513,refused,0,7.15,1,1
+893,https://paronym.jp/media/commerce/live-commerce-success/,0.476987,0.476987,read,1,4.55,0.599156,0.599156,read,1,1.16,0.599156,0.599156,read,1,1.16,1,0
+131,https://cnn.com/climate,0.201313,0.201313,read,1,4.7,0.2,0.2,read,1,0.42,0.2,0.2,read,1,0.42,1,0
+229,https://plaid.com/products/identity-verification?oggvvorjzw=qmddak3e3aia5avxvo4m,0.613139,0.613139,read,1,4.5,0.955224,0.955224,read,1,0.57,0.955224,0.955224,read,1,0.57,1,0
+211,https://www.childrens.com/health-wellness/what-is-the-best-milk-for-children,0.972727,0.972727,read,1,3.1,0.954128,0.954128,read,1,1.33,0.954128,0.954128,read,1,1.33,1,0
+3,https://developingeconomics.org/2024/06/24/post-conflict-recovery-and-trade-explainer/,0.971831,0.971831,read,1,6.46,0.957143,0.957143,read,1,0.4,0.957143,0.957143,read,1,0.4,1,0
+330,https://japan-ai.geniee.co.jp/media/tool/2232/,0.0,0.0,error,0,9.41,0.0,0.0,refused,0,8.93,0.0,0.0,refused,0,8.89,0,0
+585,https://www.thelallantop.com/visualstories,0.340176,0.340176,read,1,2.8,0.355828,0.355828,read,1,1.34,0.355828,0.355828,read,1,1.34,1,0
+351,http://blueheroncap.com?sixvxskxyc=ocrboxzvjh4wjs8ugcgj,0.986486,0.986486,read,1,4.99,0.986486,0.986486,read,1,1.77,0.986486,0.986486,read,1,1.77,1,0
+888,https://www.vergleich.org/motorradhandschuhe,0.627907,0.627907,read,1,6.99,0.706494,0.706494,read by Firecrawl,1,14.04,0.009132,0.009132,refused,0,7.06,1,1
+154,https://static.cninfo.com.cn/finalpage/2024-10-30/1221553583.PDF,0.857143,0.857143,read,1,5.1,1.0,1.0,read,1,1.3,1.0,1.0,read,1,1.3,14,0
+393,https://wordbrew.com/manufacturing/,0.930876,0.930876,read,1,3.89,0.930876,0.930876,read,1,0.95,0.930876,0.930876,read,1,0.95,1,0
+645,https://rhineruhr2025.com/de/about/commitments/sustainability,0.967742,0.967742,read,1,4.73,0.967742,0.967742,read,1,1.06,0.967742,0.967742,read,1,1.06,1,0
+757,http://www.0411hd.com/2024baiqi/baiye/yntanxian/1187407.html,0.0,0.0,gone,0,2.4,0.0,0.0,gone,0,1.54,0.0,0.0,gone,0,1.54,1,0
+36,https://redlib.catsarch.com/r/stocks/top?t=day,0.0,0.0,error,0,1.52,0.132231,0.129032,refused,0,2.28,0.132231,0.129032,refused,0,2.26,0,0
+295,https://registry.terraform.io/providers/ukfast/ecloud/latest/docs/data-sources/ecloud_floatingip,0.88,0.853659,read,1,2.41,0.906667,0.864198,read,1,2.1,0.906667,0.864198,read,1,2.1,1,0
+105,https://hbkswealth.com/cookie-policy/,1.0,1.0,read,1,1.66,1.0,1.0,read,1,0.43,1.0,1.0,read,1,0.43,1,0
+776,https://milestonepremierproperties.com/idx/mls-20640853-301_n_greenville_avenue_135_allen_tx_75002,0.956989,0.956989,read,1,8.02,0.93188,0.93188,read,1,2.77,0.93188,0.93188,read,1,2.77,1,0
+816,http://regulatorcomplete.com/dosering-senior-heste/,0.495549,0.495549,read,1,4.27,0.495549,0.495549,read,1,1.33,0.495549,0.495549,read,1,1.33,1,0
+412,https://steamcommunity.com/app/1172710/discussions/0/595146853490648464/,1.0,1.0,read,1,3.1,1.0,1.0,read,1,0.41,1.0,1.0,read,1,0.41,1,0
+899,https://support-portal.8x8.com/hc-pages/8x8/helpcenter/viewArticle.html?d=6601e10d-1b95-47a2-be2c-7dd48efb94bf,0.173494,0.173494,read,1,3.79,0.173494,0.173494,read,1,0.7,0.173494,0.173494,read,1,0.7,1,0
+740,https://www.lifesight.io/apps/sendmunk,0.224913,0.224913,read,1,2.45,0.222985,0.222985,read,1,1.42,0.222985,0.222985,read,1,1.42,1,0
+480,http://nkpmedical.com,0.367816,0.367816,read,0,2.71,0.402439,0.402439,read,1,0.72,0.402439,0.402439,read,1,0.72,1,0
+103,http://clover.com/ca/pos/accessories?srsltid=AfmBOorTE69dbWkuQudoNxwgbQoIEVr1JLw3YDBrDLVfYZ6NBlK-4JcV,0.983389,0.983389,read,1,5.11,0.983389,0.983389,read,1,5.06,0.983389,0.983389,read,1,5.06,1,0
+861,http://xn--ruqp9oinnkha258i.com/,0.5,0.5,read,1,2.24,0.333333,0.333333,read,1,1.56,0.333333,0.333333,read,1,1.56,1,0
+773,https://www.myurbanvalet.com/the-risks-of-using-home-washing-machines-for-heavy-winter-fabrics/,0.982998,0.982998,read,1,2.68,0.984424,0.984424,read,1,0.48,0.984424,0.984424,read,1,0.48,1,0
+704,https://irepartners.com/mission-values/,0.315789,0.315789,read,1,5.02,0.315789,0.315789,read,1,3.3,0.315789,0.315789,read,1,3.3,1,0
+571,https://www.engineeringforchange.org/news/vertical-farming-a-practical-approach-to-modernizing-farms-in-africa/,0.11032,0.11032,read,1,1.78,0.274336,0.274336,read by Firecrawl,1,8.91,0.038314,0.038314,refused,0,7.13,1,1
+249,https://www.braintrust.dev/docs/reference/libs/nodejs/interfaces/Evaluator,0.769231,0.769231,read,0,3.05,0.769231,0.769231,read,0,1.31,0.769231,0.769231,read,0,1.31,1,0
+135,https://www.metmuseum.org/essays/northern-song-dynasty-960-1127,0.341232,0.341232,read,1,1.47,0.379562,0.379562,read,1,3.54,0.379562,0.379562,read,1,3.54,1,0
+982,https://www.ottawaprint.com/ottawa-printing-blog.html,0.843333,0.843333,read,1,2.61,0.843333,0.843333,read,1,0.43,0.843333,0.843333,read,1,0.43,1,0
+513,https://www.pandadoc.com/blog/opportunity-management/,0.930403,0.930403,read,1,2.17,0.966292,0.966292,read,1,0.37,0.966292,0.966292,read,1,0.37,1,0
+486,http://www.mengdun.net/,0.0,0.0,read,1,16.2,0.0,0.0,read,1,1.74,0.0,0.0,read,1,1.74,1,0
+696,https://www.loc.gov/classroom-materials/?all=true&fa=partof_type:lesson+plan,0.873563,0.873563,read,1,5.4,0.960748,0.960748,read by Firecrawl,1,12.79,0.034722,0.034722,refused,0,7.39,1,1
+871,https://www.icf.church/zuerich/de/pinboard/pinboard-category/mitfahrgelegenheit/,0.253968,0.253968,read,1,3.45,0.246154,0.246154,read,1,2.82,0.246154,0.246154,read,1,2.82,1,0
+426,https://www.basvangenderen.nl/traprenovatie/trap-bekleden/betonlook,0.100629,0.100629,read,1,3.96,0.099379,0.099379,read,1,1.48,0.099379,0.099379,read,1,1.48,1,0
+439,https://www.maisongreene.co/events/paint-sip-1,0.0,0.0,gone,0,1.62,0.0,0.0,gone,0,3.81,0.0,0.0,gone,0,3.81,1,0
+599,https://chameleoncollective.com/angicel-morales/,0.29249,0.29249,read,1,2.13,0.286837,0.286837,read,1,2.87,0.286837,0.286837,read,1,2.87,1,0
+916,https://parthianwv.com,0.135802,0.135802,read,1,2.28,0.124224,0.124224,read,1,4.44,0.124224,0.124224,read,1,4.43,1,0
+340,https://www.annaka-ss.co.jp/saiyo.html,0.898876,0.898876,read,1,1.64,0.893617,0.893617,read,1,1.12,0.893617,0.893617,read,1,1.12,1,0
+353,http://hangzhou.customs.gov.cn/hangzhou_customs/575648/6010987/6473347/index.html,0.0,0.0,read,1,12.75,0.0,0.0,read by Firecrawl,1,17.45,0.0,0.0,error,0,4.7,1,1
+182,https://marketplace.beckett.com/item/21/2019-panini-prizm-prizms-red-ice-83-geno-atkins_104661082,0.075676,0.075676,read,1,4.89,0.075676,0.075676,read by Firecrawl,1,6.71,0.024845,0.024845,refused,0,1.82,1,1
+701,http://aaronkirman.com/listings/11870-ellice-st-malibu-ca-90265,0.834123,0.834123,read,1,4.53,0.776256,0.776256,read,1,1.57,0.776256,0.776256,read,1,1.57,1,0
+524,https://www.a1toyota.com/inventory/new-2025-toyota-rav4-hybrid-xle-premium-all-wheel-drive-xle-prem-awd-suv-jtmb6rfv6sd163505/,1.0,1.0,read,1,5.65,1.0,1.0,read by Firecrawl,1,7.04,0.205882,0.205882,refused,0,1.39,1,1
+579,https://www.lescouvreursdurotoit.com/en/emergency-flat-roof-repair,0.96,0.96,read,1,7.29,0.975281,0.975281,read,1,3.4,0.975281,0.975281,read,1,3.4,1,0
+767,https://m.gelonghui.com/p/1319051,0.907563,0.907563,read,1,3.95,0.857143,0.857143,read,1,0.86,0.857143,0.857143,read,1,0.86,1,0
+765,https://supplywisdom.com/product/comprehensive-intellligence,0.11194,0.11194,gone,0,2.05,0.117188,0.117188,gone,0,0.61,0.117188,0.117188,gone,0,0.61,1,0
+732,https://www.smithsonianmag.com/history/the-indigenous-americans-who-visited-europe-180981496/,0.971596,0.971596,read,1,2.14,0.976424,0.976424,read by Firecrawl,1,9.11,0.030361,0.030361,refused,0,6.97,1,1
+365,https://www.gsmarena.com/iphone_16_pro_max_vs_galaxy_s24_ultra_battery_camera_price_compared-news-64947.php,0.993548,0.993548,read,1,4.59,0.959248,0.959248,read,1,0.97,0.959248,0.959248,read,1,0.97,1,0
+39,https://ui.kws3.media/v4/?path=/docs/forms-timepicker--docs,0.874074,0.918519,read,1,3.03,0.24,0.24,read,1,1.84,0.24,0.24,read,1,1.84,1,0
+415,https://projects.propublica.org/nonprofits/organizations/850433171,0.980392,0.980392,read,1,1.9,0.980392,0.980392,read by Firecrawl,1,3.2,0.128713,0.128713,refused,0,1.3,1,1
+959,https://onlinelibrary.wiley.com/doi/10.1002/biot.202400596,0.860759,0.860759,read,1,5.16,0.860759,0.860759,read by Firecrawl,1,12.46,0.066298,0.066298,refused,0,7.3,1,1
+830,http://emagination.com,0.0,0.0,read,1,3.33,0.0,0.0,read by Firecrawl,1,4.69,0.0,0.0,refused,0,1.36,1,1
+141,https://constructalia.arcelormittal.com/files/MSB02%20Concept%20Design--3193df3624346e5b7299792599e90933.pdf,1.0,1.0,read,1,2.73,1.0,1.0,read,1,2.57,1.0,1.0,read,1,2.57,83,0
+20,https://proprintgroup.co.uk/packaging-print-quality-print-simplified/about-us/contact-us/,0.0,0.0,read,1,3.6,1.0,1.0,read,1,1.73,1.0,1.0,read,1,1.73,1,0
+492,https://www.cellartracker.com/wine.asp?iWine=5191713,0.0,0.0,refused,0,1.98,0.057143,0.058824,refused,0,1.99,0.057143,0.058824,refused,0,1.33,0,0
+970,https://morningside.ai/?tab=card1&subtab=complexdatapipelines,0.317073,0.317073,read,1,1.99,0.317073,0.317073,read,1,2.96,0.317073,0.317073,read,1,2.96,1,0
+912,https://www.hss.edu/conditions_microdiscectomy-surgery-for-herniated-disc.asp,0.926027,0.926027,read,1,2.73,0.92011,0.92011,read,1,0.6,0.92011,0.92011,read,1,0.6,1,0
+392,https://leadiq.com/c/certainty-home-lending/5ab12931510000300081e335,0.289389,0.345455,read,1,2.22,0.291139,0.367953,read,1,0.16,0.291139,0.367953,read,1,0.16,1,0
+993,https://www.dartmouth.edu/finance/purchasing/working_with_suppliers/vendor_guide/,1.0,1.0,read,1,2.37,0.990712,0.990712,read,1,0.74,0.990712,0.990712,read,1,0.74,1,0
+629,https://www.ecb.europa.eu/press/projections/html/ecb.projections202503_ecbstaff~106050a4fa.en.html,0.955519,0.955519,read,1,2.75,0.953947,0.953947,read,1,1.13,0.953947,0.953947,read,1,1.13,1,0
+879,https://us.bizay.com/en-us/iridescent-non-woven-shopper-tote?id=386073413&productGroupId=1447&indexManagementId=3&queryId=287f43dda66b2771b58012ec63599406&objectId=P29421_PCNA_IRIDESCENTNON_WOVENSHOPPERTOTE_386073413&position=3,0.075949,0.075949,read,1,1.61,0.082192,0.082192,read,1,1.72,0.082192,0.082192,read,1,1.72,1,0
+143,https://cowboystatedaily.com/2024/10/28/the-hunt-for-red-october-leads-to-wyoming-and-the-powell-man-who-bought-it/,0.576159,0.576159,read,1,2.85,0.835088,0.835088,read,1,0.23,0.835088,0.835088,read,1,0.23,1,0
+236,https://www.ci.bellefontaine.oh.us/documents/government/municipal-court/civil-small-claims/court-forms/evictions/721771,0.0,0.0,read,1,6.75,0.078431,0.078431,read,1,16.58,0.078431,0.078431,read,1,16.58,1,0
+204,https://www.ebay.com/itm/126991791185?_skw=First+Rounders+ld&itmmeta=01JPF23K1FNE24FBTTR5MD49VJ&hash=item1d914cf451:g:BsEAAeSwmyBn0yW6&itmprp=enc%3AAQAKAAAA0FkggFvd1GGDu0w3yXCmi1dmOTswmr0uBhT1eIvDC4P6kIA78KA0N%2BtKZ5VsaiIPbD3nrgHfa0bO8F%2F%2BYnNafS1tdoFwNQJwyQVNaURoE0VdA3E2kwqVs8ojOmHISjP6e4JimS7%2FB0V91M9L7kKpS65epuYSrHJDeVT1AQYyZzj%2BWwtolEE6zukQ2z%2BN4cVbZ7DBC1UzstrOjg6R0KrKeCbFpSUPz4i4c4w9ptzDHUFgbs6tZwcJ1RbkotAhXKSWJQvp9bq7fhEYJtjtifMNxpc%3D%7Ctkp%3ABk9SR5CxjuKzZQ,0.426667,0.426667,gone,0,6.45,0.032258,0.032258,refused,0,18.43,0.032258,0.032258,refused,0,18.43,1,0
+797,https://www.eastdaley.com/the-burner-tip/pipeline-owners-await-a-cash-flow-gusher,0.909597,0.909597,read,1,3.37,0.901408,0.901408,read,1,0.88,0.901408,0.901408,read,1,0.88,1,0
+396,https://www.espn.com/soccer/story/_/id/40490059/ranking-top-25-men-soccer-players-21st-century,0.927203,0.927203,read,1,3.42,0.977444,0.977444,read,1,0.36,0.977444,0.977444,read,1,0.36,1,0
+656,https://thewindsorco.com/our-properties/new-york/retail-space/hannaford-plaza-glens-falls,0.833333,0.833333,read,1,2.41,0.934579,0.934579,read,1,8.32,0.934579,0.934579,read,1,8.32,1,0
+745,https://www.recruiter.com/recruiting/video-games-gave-millennials-a-career-advantage-heres-why/,0.963952,0.963952,read,1,3.88,0.958722,0.958722,read,1,5.13,0.958722,0.958722,read,1,5.13,1,0
+83,https://www.levels.fyi/companies/affirm/salaries/software-engineer,0.368231,0.368231,read,1,3.81,0.37551,0.37551,read,1,0.17,0.37551,0.37551,read,1,0.17,1,0
+514,https://www.nichegolf.com/feed/,0.167939,0.167939,read,1,1.03,0.760181,0.760181,read,1,0.47,0.760181,0.760181,read,1,0.47,1,0
+956,https://www.toho.co.jp/anime,0.283019,0.283019,read,1,6.49,0.269058,0.269058,read,1,7.44,0.269058,0.269058,read,1,7.44,1,0
+453,https://chromeindustries.com/products/seatbelt-buckle-lg?pr_prod_strat=pinned&pr_rec_id=6faa90853&pr_rec_pid=7161666109500&pr_ref_pid=7792702750780&pr_seq=uniform,0.482993,0.482993,read,1,4.5,0.514493,0.514493,read,1,0.4,0.514493,0.514493,read,1,0.4,1,0
+468,https://indiantree.cps.golf,0.045455,0.045455,read,1,5.88,0.29703,0.29703,read by Firecrawl,1,9.39,0.018519,0.018519,refused,0,3.51,1,1
+35,https://docs.anthropic.com/de/resources/prompt-library/motivational-muse,0.211055,0.228261,read,1,4.64,0.204082,0.228261,read,1,1.1,0.204082,0.228261,read,1,1.1,1,0
+69,http://brentwood.com,1.0,1.0,read,1,1.56,1.0,1.0,read,1,0.88,1.0,1.0,read,1,0.88,1,0
+203,https://miamin.com/,0.867347,0.867347,read,1,3.81,0.784141,0.784141,read,1,0.79,0.784141,0.784141,read,1,0.79,1,0
+363,https://fleetdm.com/announcements/introducing-orbit-your-fleet-agent-manager,0.989247,1.0,read,1,2.99,0.989247,1.0,read,1,0.66,0.989247,1.0,read,1,0.66,1,0
+477,https://docs.gearset.com/en/articles/606140-which-account-should-i-use-to-log-into-gearset,0.78453,0.78453,read,1,1.71,0.84153,0.84153,read,1,0.79,0.84153,0.84153,read,1,0.79,1,0
+357,https://www.peigenesis.com/en/shop/f/D3899924JJ35SN.html,0.012422,0.012422,read,1,0.82,0.012422,0.012422,read,1,3.95,0.012422,0.012422,read,1,3.95,1,0
+381,https://docs.credal.ai/api-reference/search/search-document-collection,0.188679,0.188679,gone,0,3.71,0.141593,0.141593,gone,0,0.81,0.141593,0.141593,gone,0,0.81,1,0
+317,https://gradle.com/training/gradle-enterprise-for-productivity-engineers-4/,0.193878,0.193878,read,1,2.66,0.198953,0.198953,read,1,0.89,0.198953,0.198953,read,1,0.89,1,0
+253,https://www.zoro.com/klein-tools-screwdriver-slotted-12-12-in-square-600-12/i/G1578306/,0.486111,0.486111,read,1,5.3,0.476821,0.476821,read by Firecrawl,1,12.54,0.0,0.0,refused,0,7.24,1,1
+935,https://www.javadoc.io/doc/org.typelevel/alleycats_2.10,0.252632,0.252632,read,1,0.98,0.297872,0.297872,read,1,1.58,0.297872,0.297872,read,1,1.58,1,0
+500,https://www.leclairemfg.com/about-us/blog/2021/09/,0.072727,0.072727,gone,0,3.77,0.117647,0.117647,gone,0,5.85,0.117647,0.117647,gone,0,5.85,1,0
+38,https://www.ebsco.com/research-starters/mathematics/perimeter-and-circumference,1.0,1.0,read,1,1.56,1.0,1.0,read,1,0.23,1.0,1.0,read,1,0.23,1,0
+149,https://docs.pantheon.io/multizone-failover,0.845455,0.845455,read,1,2.12,0.946429,0.946429,read,1,0.42,0.946429,0.946429,read,1,0.42,1,0
+306,https://www.tcsg.edu/ecampus/scc-grant/about-the-grant/,0.984026,0.984026,read,1,4.97,0.990354,0.990354,read,1,0.42,0.990354,0.990354,read,1,0.42,1,0
+262,https://www.ibm.com/investor/services/annual-report,0.165517,0.165517,read,1,3.29,0.792453,0.792453,read,1,3.58,0.792453,0.792453,read,1,3.58,1,0
+116,http://webpost.westernu.edu,0.0,0.0,error,0,0.74,0.0,0.0,unreachable,0,1.23,0.0,0.0,unreachable,0,1.23,0,0
+152,https://www.aae.org/specialty/clinical-resources/root-canal-safety,1.0,1.0,read,1,2.63,1.0,1.0,read by Firecrawl,1,10.4,0.108696,0.108696,refused,0,7.76,1,1
+62,https://www.smartcompany.com.au/startupsmart/,0.25,0.25,read,1,2.68,0.269939,0.269939,read,1,0.5,0.269939,0.269939,read,1,0.5,1,0
+876,https://www.fairwaymarket.com/,0.140351,0.140351,read,1,3.62,0.16,0.16,read,1,0.9,0.16,0.16,read,1,0.9,1,0
+331,http://cartercpa.net,1.0,1.0,read,1,9.17,1.0,1.0,read,1,5.72,1.0,1.0,read,1,5.72,1,0
+455,https://www.youtube.com/watch?v=ToYyqJo2kWk&lc=Ugy2xbbwpCuDZTRXdy54AaABAg,0.369501,0.867052,read,1,10.62,0.935294,0.935294,read,1,8.44,0.935294,0.935294,read,1,8.44,1,0
+516,http://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/index.html,0.340426,0.340426,read,1,5.46,0.338983,0.338983,read,1,24.79,0.338983,0.338983,read,1,24.79,1,0
+370,https://www.irvinedds.com/dexis-digital-x-rays,0.040404,0.040404,gone,0,2.03,0.057143,0.057143,gone,0,0.49,0.057143,0.057143,gone,0,0.49,1,0
+608,https://www.zoominfo.com/c/culinary-health-fund/49154238,0.628931,0.628931,read,1,2.99,0.621429,0.621429,read by Firecrawl,1,22.64,0.040816,0.040816,refused,0,19.65,1,1
+736,https://www.channel3000.com/video/cottage-grove-library-referendum-fails/video_73b9f285-d4fe-57ae-b5b7-4606ec7b6662.html,0.301887,0.301887,read,1,3.09,0.262712,0.262712,read,1,4.53,0.262712,0.262712,read,1,4.53,1,0
+762,https://data.worldbank.org/indicator/NY.GNS.ICTR.ZS?locations=XO-CN,0.659176,0.659176,read,1,2.52,0.676692,0.676692,read by Firecrawl,1,9.91,0.012658,0.012658,refused,0,7.39,1,1
+440,https://fintool.com/app/research/companies/HLIT,0.183673,0.183673,read,1,6.23,0.183673,0.183673,read,1,1.13,0.183673,0.183673,read,1,1.13,1,0
+50,https://www.mtkxjs.com.cn/article/doi/10.12438/cst.2023-2016,0.790123,0.790123,read,1,8.2,0.22314,0.22314,read,1,1.73,0.22314,0.22314,read,1,1.73,1,0
+12,https://www.forbes.com/councils/forbestechcouncil/2025/04/28/the-missing-piece-in-ai-productivity-adoption/,0.918919,0.918919,read,1,4.81,0.923077,0.923077,read,1,0.85,0.923077,0.923077,read,1,0.85,1,0
+729,https://www.ahrtal.de/ahrwein,0.894652,0.894652,read,1,3.37,0.917492,0.917492,read,1,1.5,0.917492,0.917492,read,1,1.5,1,0
+891,https://www.wellnesspursuits.com/im-not-that-old-why-do-my-knees-hurt-so-much-2/,0.975425,0.975425,read,1,2.68,0.977273,0.977273,read,1,0.39,0.977273,0.977273,read,1,0.39,1,0
+572,https://www.taranis.com/newsroom/tech-advancements-turning-trusty-center-pivot-into-multi-pronged-precision-agriculture-tool/,0.34188,0.34188,read,1,1.77,0.417391,0.417391,read,1,0.31,0.417391,0.417391,read,1,0.31,1,0
+507,https://www.lewispalmer.org/o/lphs/news/?page_no=3,0.274194,0.274194,read,1,4.53,0.268537,0.268537,read,1,5.36,0.268537,0.268537,read,1,5.36,1,0
+197,https://nathandawe.lnk.to/windowkid-lostmyself-demo,0.142857,0.142857,read,1,4.7,0.152866,0.152866,read,1,5.84,0.152866,0.152866,read,1,5.84,1,0
+815,https://www.sport.es/es/noticias/television/iban-garcia-tiktoker-millones-seguidores-television-mediaset-116242129,0.986207,0.986207,read,1,3.48,0.989619,0.989619,read,1,0.71,0.989619,0.989619,read,1,0.71,1,0
+498,https://mypharmavision.com/career/10-essential-skills-every-pharmacist-must-have/,1.0,1.0,read,1,3.53,1.0,1.0,read,1,1.31,1.0,1.0,read,1,1.31,1,0
+289,https://wowwiki.fandom.com/wiki/%22Swamp_Eye%22_Chain_Sash,0.895105,0.895105,read,1,5.36,0.903704,0.903704,read by Firecrawl,1,12.31,0.084211,0.084211,refused,0,6.95,1,1
+233,https://www.mp.pl/lekarz/maria.pacyna-szmolke,0.785388,0.785388,read,1,2.69,0.431925,0.431925,read,1,1.73,0.431925,0.431925,read,1,1.73,1,0
+716,https://www.odq.qc.ca/en/the-odq-and-your-protection/filing-a-complaint/complaint-process,0.949153,0.949153,read,1,3.02,0.94382,0.94382,read,1,1.39,0.94382,0.94382,read,1,1.39,1,0
+409,https://ameblo.jp/ura2017/theme-10108885509.html,0.244186,0.244186,read,1,2.85,0.242775,0.242775,read,1,6.34,0.242775,0.242775,read,1,6.34,1,0
+989,https://bluvium.com/case-study/,0.316456,0.316456,read,1,1.71,0.331034,0.331034,read,1,0.83,0.331034,0.331034,read,1,0.83,1,0
+605,https://halfwheel.com/brick-house-ciento-por-ciento-slated-for-taa-2019/296566,0.882075,0.882075,read,1,22.8,0.886256,0.886256,read by Firecrawl,1,24.2,0.106762,0.106762,refused,0,1.4,1,1
+752,https://marchmountain.mvusd.net/about/employment,0.96129,0.96129,read,1,5.23,0.919094,0.919094,read by Firecrawl,1,12.29,0.088889,0.088889,refused,0,7.07,1,1
+849,https://www.portugalmistico.com/tag/pai-natal,0.039216,0.039216,read,1,5.34,0.037736,0.037736,read by Firecrawl,1,13.53,0.078431,0.078431,refused,0,8.19,1,1
+7,https://www.lexisveille.fr/search/m/PI%20et%20communication--Expropriation-921--Professions%20judiciaires-1170--Proc%C3%A9dure%20civile%20d%27ex%C3%A9cution-947/profession/Juristes%20d%27entreprise?custom_url=1&summary=PI%20et%20communication,0.274882,0.274882,read,1,3.51,0.264151,0.264151,read by Firecrawl,1,7.56,0.013889,0.013889,refused,0,4.06,1,1
+863,https://www.wdwinfo.com/disney-merchandise/monday-merch-meeting-mary-blair-hocus-pocus-pandora-halloween-more/,0.978622,0.978622,read,1,1.59,0.937355,0.937355,read by Firecrawl,1,9.06,0.051064,0.051064,refused,0,7.47,1,1
+22,https://mysemg.com/provider/dr-anilkumar-pillai-md,0.957983,0.957983,read,1,2.95,0.806452,0.806452,read,1,2.89,0.806452,0.806452,read,1,2.89,1,0
+51,https://www.peticoesonline.com.br/legislacao/lei-de-biosseguranca,0.931373,0.931373,read,1,2.71,0.931373,0.931373,read by Firecrawl,1,4.28,0.022599,0.022599,refused,0,1.56,1,1
+598,http://eldridge.com?jlglpemejg=uxt541sls5tl1smtvqnu,0.410256,0.410256,read,1,1.04,0.5625,0.5625,read,1,2.09,0.5625,0.5625,read,1,2.09,1,0
+238,https://whitefoxboutique.com/collections/loungewear/products/11th-street-sweet-kisses-lounge-shorts-cake-batter,0.138801,0.138801,gone,0,6.95,0.207469,0.207469,gone,0,1.14,0.207469,0.207469,gone,0,1.14,1,0
+462,https://cn.ukec.com/articles/info?aid=6251,0.0,0.0,gone,0,8.84,0.0,0.0,gone,0,7.32,0.0,0.0,gone,0,7.32,1,0
+333,http://www.miyuki-clinic.net/,0.0,0.0,read,1,7.51,0.0,0.0,read,1,10.97,0.0,0.0,read,1,10.97,1,0
+692,https://www.gilass.shop/products/kontrast-schwarz-kristall?pr_prod_strat=e5_desc&pr_rec_id=25d2cc0b0&pr_rec_pid=9956311433543&pr_ref_pid=9956308386119&pr_seq=uniform,0.581818,0.581818,read,1,3.52,0.859701,0.859701,read,1,0.51,0.859701,0.859701,read,1,0.51,1,0
+130,http://habbio.co.uk/?faq_category=popular-questions,1.0,1.0,read,1,6.49,1.0,1.0,read,1,1.73,1.0,1.0,read,1,1.73,1,0
+677,https://www.bignonlebray.com/equipe/emmanuelle-bouton-avocate-paris/?team=cHJhY3RpY2U9MjczNzgmbWVudV9vcmRlcj04Ng--,0.120805,0.120805,gone,0,3.09,0.105882,0.105882,gone,0,0.8,0.105882,0.105882,gone,0,0.8,1,0
+607,https://www.moja-rekonstrukcia.sk/rekonstrukcia-obyvacky,1.0,1.0,read,1,4.07,0.983294,0.983294,read,1,3.43,0.983294,0.983294,read,1,3.43,1,0
+588,https://www.rnz.co.nz/news/national/490864/hackers-selling-access-to-school-it-systems-cyber-security-firm-says,0.935657,0.935657,read,1,2.47,0.940195,0.940195,read,1,4.02,0.940195,0.940195,read,1,4.02,1,0
+730,https://claygbp.com/sectors/modelling/,0.361775,0.361775,read,1,2.43,0.363014,0.363014,read,1,1.51,0.363014,0.363014,read,1,1.51,1,0
+217,https://www.researchhub.com/paper/766400/infant-transmittedfounder-hiv-1-viruses-from-peripartum-transmission-are-neutralization-resistant-to-paired-maternal-plasma,0.057143,0.057143,gone,0,2.25,0.057971,0.057971,gone,0,2.27,0.057971,0.057971,gone,0,2.27,1,0
+268,https://sanmarin.nusd.org/news/register-to-vote-2/,0.444444,0.444444,read,1,1.97,0.444444,0.444444,read,1,0.84,0.444444,0.444444,read,1,0.84,1,0
+679,https://emol.com/noticias/Economia/2025/05/07/1165710/corfo-explica-desistimientos-chinos-litio.html,0.972549,0.972549,read,1,3.57,0.952135,0.952135,read,1,2.03,0.952135,0.952135,read,1,2.03,1,0
+635,http://katyaniexport.com,0.948936,0.948936,read,1,2.03,0.940678,0.940678,read,1,0.77,0.940678,0.940678,read,1,0.77,1,0
+533,https://stock.adobe.com/templates,0.742671,0.742671,read,1,8.21,0.742671,0.742671,read by Firecrawl,1,14.95,0.025316,0.025316,refused,0,6.75,1,1
+577,https://lelandscabins.com/tools-that-will-help-you-downsize,0.177419,0.177419,gone,0,4.02,0.178571,0.178571,gone,0,2.51,0.178571,0.178571,gone,0,2.51,1,0
+33,https://www.findchips.com/detail/sit3372ac-4b2-25nu30.720000y/SiTime-Corporation,0.873096,0.873096,read,1,2.6,0.93,0.93,read by Firecrawl,1,9.89,0.128,0.128,refused,0,7.29,1,1
+21,https://www.okx.com/convert/aevo-to-huf,0.61165,0.61165,read,1,3.93,0.578947,0.578947,read,1,0.81,0.578947,0.578947,read,1,0.81,1,0
+610,https://www.nobledesktop.com/learn/digital-marketing/how-to-write-a-winning-value-proposition-for-a-digital-marketing-campaign,0.921569,0.921569,read,1,2.13,0.921569,0.921569,read,1,0.92,0.921569,0.921569,read,1,0.92,1,0
+483,https://www.aprilaba.com/areas-we-serve/williamstown,1.0,1.0,read,1,2.46,1.0,1.0,read,1,0.56,1.0,1.0,read,1,0.56,1,0
+747,https://www.motaauto.com/subaru-to-stop-assembling-vehicles-in-asean-from-2025/,0.980952,0.980952,read,1,5.55,0.996795,0.996795,read,1,2.87,0.996795,0.996795,read,1,2.87,1,0
+717,https://ecqi.healthit.gov/fhir,0.461538,0.461538,read,1,2.54,0.473054,0.473054,read,1,0.91,0.473054,0.473054,read,1,0.91,1,0
+988,https://www.dailymirror.lk/print/business-news/Hayleys-to-dispose-Singer-stake-credit-outlook-revised-to-Negative/273-196738,0.048,0.048,read,1,2.02,0.989474,0.989474,read,1,0.56,0.989474,0.989474,read,1,0.56,1,0
+919,https://altvia.com/brie-aletto-titan-100-recipient-2024/,0.994175,0.994175,read,1,2.78,0.996109,0.996109,read,1,0.71,0.996109,0.996109,read,1,0.71,1,0
+727,https://www.kerstpakketmeteengoedverhaal.nl/pages/goede-verhalen,0.0,0.0,error,0,1.97,0.0,0.0,unreachable,0,0.93,0.0,0.0,unreachable,0,0.93,0,0
+592,https://www.localsearch.com.au/qld/brisbane/daguilar,0.837905,0.837905,read,1,24.8,0.837905,0.837905,read by Firecrawl,1,26.14,0.025974,0.025974,refused,0,1.34,1,1

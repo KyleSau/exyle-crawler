@@ -1,0 +1,36 @@
+{
+  "name": "exyle-crawler",
+  "version": "0.1.0",
+  "description": "Reads web pages as clean Markdown: scrape, crawl, map and search. No npm dependencies. Your own Firecrawl account can stand in for pages that refuse it.",
+  "type": "module",
+  "exports": "./src/index.mjs",
+  "bin": {
+    "exyle-crawler": "bin/exyle-crawler.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "vendor",
+    "THIRD_PARTY.md"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:live": "node --test \"test/live/*.test.mjs\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KyleSau/exyle-crawler.git"
+  },
+  "keywords": [
+    "web-scraper",
+    "crawler",
+    "markdown",
+    "html-to-markdown",
+    "firecrawl",
+    "ai-agents"
+  ],
+  "license": "MIT"
+}
