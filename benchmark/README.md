@@ -19,10 +19,10 @@ Every page is in [results.csv](results.csv).
 ## How it was measured
 
 - **The pages.** Firecrawl's [scrape-content-dataset-v1](https://huggingface.co/datasets/firecrawl/scrape-content-dataset-v1)
-  has 1,000 pages, each with a short text that a person picked as its core. 850 of them have such a text. They were put in
-  a random order once, and the last 205 were kept aside while the crawler was built. Nobody looked at them before the test.
+  has 1,000 pages. For 850 of them a person picked a short text as the core of the page. Those 850 were put in a random
+  order once, and the last 205 were kept aside while the crawler was built. Nobody looked at them before the test.
 - **The rules came first.** The code, the rules and the way of counting were fixed before the first of these pages was
-  read. Nothing was changed or tried again afterwards.
+  read. No page was tried again because of its result.
 - **The same moment, the same computer.** Both read each page live, side by side. Firecrawl was the hosted service with
   its standard settings, asked for the page as it is now and not for a stored copy.
 - **The backup.** The crawler decided by itself when to ask Firecrawl. It got the answer that Firecrawl gave for the same
@@ -36,7 +36,8 @@ Two things you should know about this run:
 - When it ran, the crawler still knew the names of three other companies' bots and tried them last. This version does not.
   The 12 pages whose answer came under such a name were read once more without it in the same run, and only those second
   readings count here.
-- It broke off after 124 pages, when the computer restarted, and went on half an hour later.
+- It broke off after 124 pages, when the computer restarted, and went on half an hour later. The page that was open at
+  that moment was read again by both.
 
 ## Where the lead gets thin
 

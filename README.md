@@ -3,7 +3,7 @@
 Reads web pages as clean Markdown, for people and for AI agents. It scrapes a page, crawls a site, lists a site's
 addresses and searches the web. It runs on your own computer with Node.js and needs no npm packages and no API key.
 
-## Against Firecrawl
+## Compared with Firecrawl
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="benchmark/score-dark.svg">
